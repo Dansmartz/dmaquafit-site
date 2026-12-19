@@ -15,7 +15,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -f dm-aqua-fit.html ]; then
-            git mv dm-aqua-fit.html index.html
+            git mv -f dm-aqua-fit.html index.html
             git commit -m "Replace index.html with dm-aqua-fit.html"
             git push
           else
